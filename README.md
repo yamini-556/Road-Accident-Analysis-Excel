@@ -1,27 +1,23 @@
 # Road Accident Analysis Dashboard | Microsoft Excel
 
+![Road Accident Dashboard](road-accident-dashboard.png)
+
 ## Overview
 
-This project presents an interactive Excel dashboard built to analyze road accident data and provide insights into casualty trends, vehicle involvement, road conditions, and accident severity. The dashboard enables users to monitor key metrics through interactive filters and visualizations.
+An interactive Microsoft Excel dashboard developed to analyze road accident data and monitor casualty trends, accident severity, vehicle involvement, and road conditions. The dashboard enables users to explore accident patterns through dynamic filtering and executive-level visualizations.
 
 ---
 
 ## Dashboard Features
 
-- KPI cards for Total, Fatal, Serious, and Slight Casualties
+- KPI summary for Total, Fatal, Serious, and Slight Casualties
 - Monthly casualty trend analysis
 - Casualties by Vehicle Type
 - Casualties by Road Type
 - Casualties by Road Surface
-- Urban vs Rural analysis
-- Light condition analysis
+- Urban vs Rural comparison
+- Light Condition analysis
 - Interactive slicers for dynamic filtering
-
----
-
-## Dashboard Preview
-
-![Road Accident Dashboard](road-accident-dashboard.png)
 
 ---
 
